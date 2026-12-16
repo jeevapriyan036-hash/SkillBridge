@@ -1,0 +1,21 @@
+# Compiled / build outputs
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/data/
+frontend/dist/
+frontend/node_modules/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment / local overrides
+.env
+*.local
+backend/src/main/resources/application-local.yml
+
+# IDE files
+.idea/
+.vscode/
+*.iml
